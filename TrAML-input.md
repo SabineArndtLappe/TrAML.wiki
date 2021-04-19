@@ -1,4 +1,4 @@
-# Preparing input files for TrAML
+# 2.1 Preparing input files for TrAML
 
 TrAML requires **.txt files** as input. There are two types of input files, which both have to correspond to the same format: 
 
