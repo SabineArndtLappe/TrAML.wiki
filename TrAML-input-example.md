@@ -15,5 +15,5 @@ Here is the model setup:
 
 For convenience, we use a single file as a lexicon and a test set. Here is a screenshot of the required format.
 
-![input format example](C:/Users/arndtlappe/Documents/Forschung/AM_materials/Wiki/dataformat.png)
+![dataformat](https://user-images.githubusercontent.com/35956933/115263376-aba52e80-a135-11eb-9434-7ac20ee23c84.png)
 
