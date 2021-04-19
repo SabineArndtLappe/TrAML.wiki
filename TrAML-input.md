@@ -20,7 +20,7 @@ In the lexicon file the observed class will be used to determine the predictions
 In the test file the observed class will be used for assessment of predictive accuracy of the classifier. If class is unknown for the test set, leave blank but do start lines with a comma.
 
 **FEATURE (tab-separated, comma-separated from CLASS and IDENTIFIER)**
-A set of aligned features that characterise lexicon and test items. 'Aligned' means that all lines in lexicon and test files must have the same number of features, and that only corresponding features will be compared during classification. For example, FEATURE02 in one exemplar will only be compared to FEATURE02 in other exemplars.
+A set of aligned features that characterise lexicon and test items. 'Aligned' means that all lines in lexicon and test files must have the same number of features, and that only corresponding features will be compared during classification. For example, FEATURE02 in one exemplar will only be compared to FEATURE02 in other exemplars. Empty features must be coded '='.
 
 **IDENTIFIER** (comma-separated from FEATURE)
 a code that the researcher might find useful in identifying an exemplar, but which will be ignored for classification by the algorithm
