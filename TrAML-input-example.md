@@ -9,7 +9,7 @@ Here is the model setup:
 
 **CLASS:** The class we are interested is the suffix that is predicted to be used on the basis of existing words ending in -ity and -ness. The class 'suffix' has two values: 'ity' and 'ness'.
 
-**FEATURES:** The features are the properties on which we want to compare our words. We choose the sounds that make up the last two syllables of the base. Empty cells must be filled by '='.
+**FEATURES:** The features are the properties on which we want to compare our words. We choose the sounds that make up the last two syllables of the base (and two other features, cf. below). Empty cells are filled by '=' (Note that empty cells MUST be filled this way)
 
 **IDENTIFIER:** We choose an orthographic representation of the word as a convenient label. 
 
